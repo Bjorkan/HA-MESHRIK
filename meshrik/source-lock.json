@@ -1,10 +1,10 @@
 {
-  "source_version": "3.17.1",
-  "source_sha": "d08bb1113f08928e16585f9f0d5d84aeae6df2e4",
+  "source_version": "3.18.0",
+  "source_sha": "24c71da951bc55f1be5d80fd7af1126988987795",
   "source_image": "ghcr.io/bjorkan/meshrik",
-  "source_digest": "sha256:1a609379c6eeb2b6a53d027b933ff2d2754797a318683f6a16c9dc0b2bf2a353",
-  "source_url": "https://github.com/Bjorkan/MESHRIK/releases/tag/v3.17.1",
-  "wrapper_version": "3.17.1.6",
+  "source_digest": "sha256:335576eef55e7e8f39c5d86da6235ecb919bd50928e49a81a0a5d121c148ff6f",
+  "source_url": "https://github.com/Bjorkan/MESHRIK/releases/tag/v3.18.0",
+  "wrapper_version": "3.18.0.65",
   "wrapper_image": "ghcr.io/bjorkan/ha-meshrik/meshrik-app",
-  "wrapper_digest": "sha256:bd459edf83fd4e5a4fb00c0fcb6a6d35531bb4169e09d16ab1b3d0e11865b4db"
+  "wrapper_digest": "sha256:a8ee998a5b4ceb8df26f03a8998142fb434406459730b40022eb1f924ed0f0fb"
 }

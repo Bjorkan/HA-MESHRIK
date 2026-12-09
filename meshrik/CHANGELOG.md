@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.18.0.65
+
+- Package [MESHRIK 3.18.0](https://github.com/Bjorkan/MESHRIK/releases/tag/v3.18.0) from commit `24c71da951bc55f1be5d80fd7af1126988987795`.
+- Pin source image digest `sha256:335576eef55e7e8f39c5d86da6235ecb919bd50928e49a81a0a5d121c148ff6f`.
+
+
 ## Unreleased
 
 - Publish Virtual Companion TCP on host port 5000 by default. Enable the integration separately
