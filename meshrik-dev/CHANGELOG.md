@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.09.109
+
+- Package MESHRIK edge commit [`24c71da951bc55f1be5d80fd7af1126988987795`](https://github.com/Bjorkan/MESHRIK/commit/24c71da951bc55f1be5d80fd7af1126988987795).
+- Pin source image digest `sha256:335576eef55e7e8f39c5d86da6235ecb919bd50928e49a81a0a5d121c148ff6f`.
+
+
 ## 2026.11.15.85
 
 - Package MESHRIK edge commit [`075064e8d0cc428c39ff7607424e91ef93b3ce0e`](https://github.com/Bjorkan/MESHRIK/commit/075064e8d0cc428c39ff7607424e91ef93b3ce0e).
